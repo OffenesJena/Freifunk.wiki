@@ -1,13 +1,5 @@
 ### OpenWRT - Install
 
-#### Links
-
-- http://wiki.openwrt.org/doc/uci/wireless
-- http://downloads.openwrt.org/chaos_calmer/15.05-rc3/x86/geode/packages/base/
-- http://wiki.openwrt.org/toh/pcengines/alix
-- https://www.sown.org.uk/wiki/ALIX_2C2
-
-
 #### Additional packages
 
     opkg install joe mc tcpdump e2fsprogs fdisk resize2fs kmod-usb-storage ethtool git gnupg pciutils sshfs sudo ebtables ebtables-utils kmod-ebtables-watchers haveged iptables-mod-extra kmod-mii kmod-tun
