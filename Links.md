@@ -14,4 +14,3 @@
 - https://freifunk-halle.org/mediawiki/wiki/WAN_%C3%BCber_WLAN
 - http://wireless.subsignal.org/index.php?title=IP-System
 - http://wiki.freifunk-mainz.de/w/FAQ
-- 
