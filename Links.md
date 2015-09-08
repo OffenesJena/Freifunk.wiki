@@ -14,3 +14,4 @@
 - https://freifunk-halle.org/mediawiki/wiki/WAN_%C3%BCber_WLAN
 - http://wireless.subsignal.org/index.php?title=IP-System
 - http://wiki.freifunk-mainz.de/w/FAQ
+- http://cris.bytesnblades.net/2009/11/29/installing-openwrt-on-the-alix-board/
