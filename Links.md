@@ -15,3 +15,7 @@
 - http://wireless.subsignal.org/index.php?title=IP-System
 - http://wiki.freifunk-mainz.de/w/FAQ
 - http://cris.bytesnblades.net/2009/11/29/installing-openwrt-on-the-alix-board/
+- http://freifunk.net/weil-am-rhein/2014/07/13/internet-gateway-einrichten/
+- https://wiki.freifunk-franken.de/w/Freifunk-Gateway_aufsetzen
+- https://freifunk-ansbach.de
+
